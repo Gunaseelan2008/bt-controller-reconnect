@@ -1,0 +1,4 @@
+reconnect.log
+*.log
+*.pdb
+*.user
